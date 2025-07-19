@@ -1,0 +1,10 @@
+dist/
+node_modules/
+
+public/build/
+public/manifest.json
+
+*.zip
+
+.env
+.DS_Store
